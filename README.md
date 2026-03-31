@@ -1,1 +1,1 @@
-# test.bat
+echo Hello from Jenkins
